@@ -188,3 +188,12 @@ bindsym $mod+r mode "resize"
 bar {
         status_command i3status
 }
+
+# Reload picom on i3 refresh
+exec_always picom --config ~/.config/picom.conf
+
+# Set wallpaper to most recent
+exec_always nitrogen --restore
+
+# Flameshot screenshot GUI
+bindsym Print exec flameshot gui
